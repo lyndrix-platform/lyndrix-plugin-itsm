@@ -91,8 +91,8 @@ UI_RECORD_LINK = "/apps/lyndrix-plugin-itsm/itsm?record="
 
 manifest = ModuleManifest(
     id=PLUGIN_ID,
-    name="IT Service Management",
-    version="0.4.0",
+    name="ITSM",
+    version="0.4.1",
     description=(
         "Incidents, changes, problems, requests and tasks with catalog-driven "
         "processes, audit journal, CI links and attachments. Native suite today, "
@@ -108,7 +108,7 @@ manifest = ModuleManifest(
     react_ui=True,
     i18n_namespace="itsm",
     react_routes=[
-        {"path": "/itsm", "label": "Service Management", "icon": "support_agent",
+        {"path": "/itsm", "label": "ITSM", "icon": "support_agent",
          "sidebar_visible": True},
     ],
     # Operator settings — edited via the core's schema-driven settings modal,
