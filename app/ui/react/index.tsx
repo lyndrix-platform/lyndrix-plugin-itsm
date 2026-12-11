@@ -4,6 +4,6 @@ import PluginApp from './PluginApp'
 ;(window as unknown as Record<string, unknown>)['__lyndrix_plugin_lyndrix_plugin_itsm'] = {
   PluginApp,
   pluginRoutes: [
-    { path: '/itsm', label: 'Service Management', icon: 'support_agent', sidebar_visible: true },
+    { path: '/itsm', label: 'ITSM', icon: 'support_agent', sidebar_visible: true },
   ],
 }
